@@ -13,6 +13,6 @@ This is how to compile and run the program:
 9. `telnet arm`
 10. `user2` 
 11. `q6coHjd7P`
-12. `cd McNamaraRicard_SENG440`
+12. `cd McNamaraRicard_SENG440/`
 13. `chmod +x main.exe`
 14. `./main.exe`
