@@ -5,7 +5,7 @@ This is how to compile and run the program:
 4. Choose one of the following commands to compile the code:
 ```
 For Non-optimized: arm-linux-gcc -static -std=c99  -o main.exe main.c -lm
-For neon:  /opt/arm/4.3.2/bin/arm-linux-gcc -mfloat-abi=softfp -mfpu=neon -static -std=c99 -o main.exe -O3 main.c -lm
+For neon:  /opt/arm/4.3.2/bin/arm-linux-gcc -mfloat-abi=softfp -mfpu=neon -static -std=c99 -O3 -o main.exe main.c -lm
 ```
 5. Run the command `lftp user2@arm`. Password is: `q6coHjd7P`
 6. Run the command `put -O ~/McNamaraRicard_SENG440 ~/../../../tmp/SENG440-CourseProject/main.exe` to update executable
