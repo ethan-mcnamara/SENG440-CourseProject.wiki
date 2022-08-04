@@ -1,7 +1,7 @@
 This is how to compile and run the program:
 1. `ssh <user>@ugls.ece.uvic.ca`
 2. `ssh <user>@seng440.ece.uvic.ca`
-3. If the repository is not present, use the command `https://github.com/ethan-mcnamara/SENG440-CourseProject.git` to create the directory. Move the directory into the `tmp` folder (the `tmp` folder is above the home page).
+3. If the repository is not present, use the command `git clone https://github.com/ethan-mcnamara/SENG440-CourseProject.git` to create the directory. Move the directory into the `tmp` folder (the `tmp` folder is above the home page).
 4. Choose one of the following commands to compile the code:  \
 ```arm-linux-gcc -static -std=c99  -o main.exe main.c```  \
 ```arm-linux-gcc -mfloat-abi=softfp -mfpu=neon -static -std=c99 -O3 -o main.exe main.c```
