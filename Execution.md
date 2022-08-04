@@ -11,5 +11,6 @@ For neon:  /opt/arm/4.3.2/bin/arm-linux-gcc -mfloat-abi=softfp -mfpu=neon -stati
 6. Run the command `put -O ~/McNamaraRicard_SENG440 ~/../../../tmp/SENG440-CourseProject/main.exe` to update executable
 7. Exit `lftp`
 8. Use command `telnet arm`. Username: `user2` Password: `q6coHjd7P`
+9. Enter the directory `cd McNamaraRicard_SENG440`
 9. Run the command `chmod +x main.exe`
 10. Run the command `./main.exe`
