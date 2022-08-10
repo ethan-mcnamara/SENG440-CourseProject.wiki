@@ -11,7 +11,7 @@ __SAD Calculation (From For-loop Beginning)__: The elapsed time is 0.067003 seco
 Neon
 ------------------------
 __Full-Execution__: The elapsed time is 0.059927 seconds  \
-__Full-Execution with `-O3`__: The elapsed time is 0.014141 seconds   \
+__Full-Execution with `-O3`__: The elapsed time is 0.014141 seconds
 
 The remaining values do not consider the `-O3` flag.    \
 __Process-Frames (from Frame initialisation)__: The elapsed time is 0.013947 seconds    \
